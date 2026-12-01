@@ -3,7 +3,7 @@
   <img alt="Daniel Duanliang Wang, mixed-signal IC design, B.S. Electrical Engineering, NYCU 2026" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<br>
+<p align="center"><a href="https://danielwang890.github.io">danielwang890.github.io</a></p>
 
 I'm interested in how to split the work between analog circuits and digital logic, and in digital techniques that correct analog non-idealities.
 
