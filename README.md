@@ -33,8 +33,8 @@ I'm interested in how to split the work between analog circuits and digital logi
 **SystemVerilog verification testbench** · [code](https://github.com/jasniel666/iclab-2025/tree/main/SV_Testbench)<br>
 <sub>golden model · 26 SVA assertions · 100% functional coverage</sub>
 
-**tANS entropy encoder**<br>
-<sub>ASIC rebuild of two published FPGA encoders · Python golden model · code not public yet</sub>
+**tANS entropy encoder** · [code](https://github.com/jasniel666/tans-encoder)<br>
+<sub>ASIC rebuild of two published FPGA encoders, 2× throughput up to 32 symbols · Python models and table generators</sub>
 
 <br>
 
